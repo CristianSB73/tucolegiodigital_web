@@ -86,6 +86,14 @@ const LandingPage = () => {
                     <div className="collapse navbar-collapse" id="navbarNav">
                         <ul className="navbar-nav ms-auto align-items-center fw-medium">
                             <li className="nav-item me-3"><button className="nav-link btn btn-link text-dark text-decoration-none nav-custom-link" onClick={() => scrollToSection('ecosistema')}>El Ecosistema</button></li>
+                            <li className="nav-item me-3">
+                                <button
+                                    className="nav-link btn btn-link text-primary fw-bold text-decoration-none nav-custom-link"
+                                    onClick={() => scrollToSection('lite')}
+                                >
+                                    <i className="bi bi-stars me-1"></i>Para Docentes
+                                </button>
+                            </li>
                             <li className="nav-item me-3"><button className="nav-link btn btn-link text-dark text-decoration-none nav-custom-link" onClick={() => scrollToSection('innovacion')}>Innovación</button></li>
                             <li className="nav-item me-3"><button className="nav-link btn btn-link text-dark text-decoration-none nav-custom-link" onClick={() => scrollToSection('cumplimiento')}>Normativa</button></li>
                             <li className="nav-item me-3"><button className="nav-link btn btn-link text-dark text-decoration-none nav-custom-link" onClick={() => scrollToSection('proposito')}>Nosotros</button></li>
@@ -98,6 +106,12 @@ const LandingPage = () => {
                                     <li><a className="dropdown-item py-2 fw-medium d-flex align-items-center" href="https://libclass.cl" target="_blank" rel="noopener noreferrer"><img src={logoLibClass} alt="libClass" style={{ height: '24px', width: 'auto' }} className="me-3" /> Portal Académico</a></li>
                                     <li><hr className="dropdown-divider my-1" /></li>
                                     <li><a className="dropdown-item py-2 fw-medium d-flex align-items-center" href="https://kodeca.cl" target="_blank" rel="noopener noreferrer"><img src={logoKodeca} alt="Kódeca" style={{ height: '24px', width: 'auto' }} className="me-3" /> Portal Financiero</a></li>
+                                    <li><hr className="dropdown-divider my-1" /></li>
+                                    <li>
+                                        <a className="dropdown-item py-2 fw-bold text-primary d-flex align-items-center" href="https://libclass.cl/lite/login" target="_blank" rel="noopener noreferrer">
+                                            <i className="bi bi-lightning-charge-fill text-warning fs-5 me-3"></i> libClass LITE (Gratis)
+                                        </a>
+                                    </li>
                                 </ul>
                             </li>
                         </ul>
@@ -133,6 +147,17 @@ const LandingPage = () => {
                                     Conocer Productos
                                 </button>
                             </div>
+                            <p className="mt-4 small text-muted">
+                                ¿Eres profesor y quieres probar nuestra IA hoy mismo?{' '}
+                                <a
+                                    href="https://libclass.cl/lite/login"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="fw-bold text-primary text-decoration-none"
+                                >
+                                    Crea tu cuenta gratis en libClass LITE (5 créditos de regalo) <i className="bi bi-arrow-right"></i>
+                                </a>
+                            </p>
                         </motion.div>
 
                         <motion.div
@@ -212,6 +237,86 @@ const LandingPage = () => {
                 </div>
             </section>
 
+            {/* SECCIÓN DESTACADA: LIBCLASS LITE PARA DOCENTES */}
+            <section id="lite" className="py-5 position-relative overflow-hidden" style={{ background: 'linear-gradient(135deg, #0d6efd 0%, #0a369d 100%)' }}>
+                <div className="container py-5 text-white position-relative z-1">
+                    <div className="row align-items-center g-5">
+                        <motion.div className="col-lg-6" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeRight}>
+                            <span className="badge bg-warning text-dark px-3 py-2 rounded-pill mb-3 fw-bold shadow-sm">
+                                <i className="bi bi-lightning-charge-fill me-1"></i> NUEVO · Uso Individual para Profesores
+                            </span>
+                            <h2 className="fw-bold display-5 mb-3">
+                                Prepara tu clase y su evaluación en menos de 2 minutos.
+                            </h2>
+                            <p className="lead opacity-75 mb-4">
+                                ¿Tu colegio aún no tiene libClass? No importa. Con <strong>libClass LITE</strong> puedes usar nuestra Inteligencia Artificial desde hoy, sin instalaciones ni contratos.
+                            </p>
+
+                            <ul className="list-unstyled mb-4">
+                                <li className="mb-3 d-flex align-items-start">
+                                    <i className="bi bi-easel2-fill text-warning fs-5 me-3 mt-1"></i>
+                                    <span><strong>Presentaciones PowerPoint (.PPTX) editables:</strong> Genera las láminas de tu clase del día con objetivos, ejemplos y notas del orador.</span>
+                                </li>
+                                <li className="mb-3 d-flex align-items-start">
+                                    <i className="bi bi-magic text-warning fs-5 me-3 mt-1"></i>
+                                    <span><strong>Guías alineadas a tus clases:</strong> Selecciona una o varias de tus PPT creadas y genera evaluaciones que preguntan exactamente lo que pasaste en sala.</span>
+                                </li>
+                                <li className="d-flex align-items-start">
+                                    <i className="bi bi-phone-fill text-warning fs-5 me-3 mt-1"></i>
+                                    <span><strong>PDF listo o respuesta en vivo:</strong> Imprime con fórmulas matemáticas impecables o comparte un link/PIN para que tus alumnos respondan desde su celular.</span>
+                                </li>
+                            </ul>
+
+                            <div className="d-flex flex-column flex-sm-row align-items-sm-center gap-3 mt-4">
+                                <a
+                                    href="https://libclass.cl/lite/login"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="btn btn-warning text-dark btn-lg px-5 py-3 rounded-pill fw-bold shadow-lg"
+                                >
+                                    Probar Gratis Ahora <i className="bi bi-arrow-right ms-2"></i>
+                                </a>
+                                <span className="small opacity-75">
+                                    <i className="bi bi-gift-fill text-warning me-1"></i>
+                                    Incluye <strong>5 créditos gratis</strong> al registrarte
+                                </span>
+                            </div>
+                        </motion.div>
+
+                        {/* Tarjeta visual del flujo */}
+                        <motion.div className="col-lg-6" initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeLeft}>
+                            <div className="bg-white text-dark p-4 p-md-5 rounded-4 shadow-lg">
+                                <h5 className="fw-bold text-primary mb-4 text-center">¿Cómo funciona libClass LITE?</h5>
+
+                                <div className="d-flex align-items-start mb-4">
+                                    <div className="bg-primary bg-opacity-10 text-primary rounded-circle d-flex align-items-center justify-content-center fw-bold flex-shrink-0 me-3" style={{ width: '42px', height: '42px' }}>1</div>
+                                    <div>
+                                        <h6 className="fw-bold mb-1">Crea tu PPT diario <span className="badge bg-light text-primary border ms-1">1 crédito</span></h6>
+                                        <p className="text-muted small mb-0">Elige tema, curso y estilo visual. Descargas el archivo PowerPoint listo para proyectar.</p>
+                                    </div>
+                                </div>
+
+                                <div className="d-flex align-items-start mb-4">
+                                    <div className="bg-success bg-opacity-10 text-success rounded-circle d-flex align-items-center justify-content-center fw-bold flex-shrink-0 me-3" style={{ width: '42px', height: '42px' }}>2</div>
+                                    <div>
+                                        <h6 className="fw-bold mb-1">Convierte tus clases en Guía <span className="badge bg-light text-success border ms-1">2 créditos</span></h6>
+                                        <p className="text-muted small mb-0">Marca las presentaciones de la semana y genera una guía o evaluación 100% fiel a tu clase.</p>
+                                    </div>
+                                </div>
+
+                                <div className="d-flex align-items-start">
+                                    <div className="bg-warning bg-opacity-25 text-dark rounded-circle d-flex align-items-center justify-content-center fw-bold flex-shrink-0 me-3" style={{ width: '42px', height: '42px' }}>3</div>
+                                    <div>
+                                        <h6 className="fw-bold mb-1">Evalúa en PDF o en línea</h6>
+                                        <p className="text-muted small mb-0">Obtén resultados instantáneos de todo tu curso sin pasar el fin de semana corrigiendo.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </motion.div>
+                    </div>
+                </div>
+            </section>
+
             {/* INNOVACIÓN: AGREGADO EL MOTOR DE HORARIOS CON IA */}
             <section id="innovacion" className="py-5" style={{ backgroundColor: '#f0f4fc' }}>
                 <div className="container py-5">
@@ -234,7 +339,7 @@ const LandingPage = () => {
                             <motion.div className="col-lg-4 col-md-6" key={index} initial="hidden" whileInView="visible" viewport={{ once: true }} variants={fadeUp} transition={{ delay: index * 0.2 }}>
                                 <div className="card h-100 border-0 shadow-sm rounded-4 p-4 feature-card bg-white text-center hover-lift">
                                     <div className={`bg-${item.color || 'primary'} bg-opacity-10 rounded-circle d-flex align-items-center justify-content-center mx-auto mb-4`} style={{ width: '80px', height: '80px' }}>
-                                        <i className={`bi ${item.icon} fs-2 ${item.color === 'indigo' ? 'text-indigo' : `text-${item.color}`}`} style={item.color === 'indigo' ? {color: '#4e73df'} : {}}></i>
+                                        <i className={`bi ${item.icon} fs-2 ${item.color === 'indigo' ? 'text-indigo' : `text-${item.color}`}`} style={item.color === 'indigo' ? { color: '#4e73df' } : {}}></i>
                                     </div>
                                     <h4 className="fw-bold mb-3" style={{ fontSize: '1.35rem' }}>{item.title}</h4>
                                     <p className="text-muted small mb-0" style={{ fontSize: '0.95rem', lineHeight: '1.6' }}>{item.desc}</p>
@@ -386,7 +491,7 @@ const LandingPage = () => {
                             {sent ? (
                                 <motion.div initial={{ opacity: 0, scale: 0.9 }} animate={{ opacity: 1, scale: 1 }} className="alert alert-success border-0 p-4 rounded-4 shadow-sm">
                                     <i className="bi bi-check-circle-fill me-2 fs-5"></i>
-                                    ¡Mensaje enviado con éxito! Nos contactaremos pronto con tu institution.
+                                    ¡Mensaje enviado con éxito! Nos contactaremos pronto con tu institución.
                                 </motion.div>
                             ) : (
                                 <form ref={form} onSubmit={sendEmail} className="bg-dark p-4 rounded-4 shadow-sm border border-secondary">
