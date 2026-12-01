@@ -346,3 +346,8 @@ body, html {
     left: 5%;
   }
 }
+
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+}

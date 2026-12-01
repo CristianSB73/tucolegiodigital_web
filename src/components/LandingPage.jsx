@@ -181,19 +181,19 @@ const LandingPage = () => {
             </nav>
 
             {/* 2. HERO SECTION CON ORBES VIVOS Y MOCKUP FLOTANTE */}
-            <section className="position-relative overflow-hidden" style={{ paddingTop: '115px', paddingBottom: '75px', backgroundColor: '#f8fafc' }}>
-                {/* Orbe ambiental animado 1 */}
+            <section className="position-relative overflow-hidden" style={{ paddingTop: '105px', paddingBottom: '65px', backgroundColor: '#f8fafc' }}>
+                {/* Orbe ambiental animado 1 (opacidad explícita para compatibilidad total) */}
                 <motion.div
-                    className="position-absolute top-0 end-0 rounded-circle bg-primary opacity-10"
-                    style={{ width: '650px', height: '650px', zIndex: 0, filter: 'blur(90px)' }}
-                    animate={{ scale: [1, 1.15, 1], x: [0, 30, 0], y: [0, -25, 0] }}
+                    className="position-absolute top-0 end-0 rounded-circle bg-primary"
+                    style={{ width: '420px', height: '420px', opacity: 0.1, zIndex: 0, filter: 'blur(80px)', pointerEvents: 'none' }}
+                    animate={{ scale: [1, 1.12, 1], x: [0, 15, 0], y: [0, -15, 0] }}
                     transition={{ repeat: Infinity, duration: 9, ease: 'easeInOut' }}
                 />
                 {/* Orbe ambiental animado 2 */}
                 <motion.div
-                    className="position-absolute bottom-0 start-0 rounded-circle bg-info opacity-10"
-                    style={{ width: '480px', height: '480px', zIndex: 0, filter: 'blur(85px)' }}
-                    animate={{ scale: [1, 1.2, 1], x: [0, -20, 0], y: [0, 20, 0] }}
+                    className="position-absolute bottom-0 start-0 rounded-circle bg-info"
+                    style={{ width: '340px', height: '340px', opacity: 0.1, zIndex: 0, filter: 'blur(75px)', pointerEvents: 'none' }}
+                    animate={{ scale: [1, 1.15, 1], x: [0, -10, 0], y: [0, 15, 0] }}
                     transition={{ repeat: Infinity, duration: 11, ease: 'easeInOut' }}
                 />
 
@@ -205,18 +205,25 @@ const LandingPage = () => {
                             initial="hidden"
                             animate="visible"
                         >
-                            <motion.div variants={fadeUpItem}>
-                                <span className="badge bg-white text-dark px-3 py-2 rounded-pill mb-3 fw-bold border shadow-sm">
+                            <motion.div variants={fadeUpItem} className="mb-3">
+                                <span
+                                    className="badge bg-white text-dark px-3 py-2 rounded-pill fw-bold border shadow-sm d-inline-block"
+                                    style={{ whiteSpace: 'normal', lineHeight: '1.4', maxWidth: '100%' }}
+                                >
                                     <i className="bi bi-shield-fill-check text-success me-2"></i>
                                     Circular N°30 · Decreto 67 · IA Pedagógica Integrada
                                 </span>
                             </motion.div>
 
-                            <motion.h1 variants={fadeUpItem} className="display-5 fw-bold text-dark mb-3" style={{ lineHeight: '1.15' }}>
+                            <motion.h1
+                                variants={fadeUpItem}
+                                className="fw-bold text-dark mb-3"
+                                style={{ fontSize: 'clamp(1.85rem, 4.5vw, 2.9rem)', lineHeight: '1.18' }}
+                            >
                                 Gestión escolar inteligente que <span className="text-primary">protege tus aprendizajes y tus finanzas.</span>
                             </motion.h1>
 
-                            <motion.p variants={fadeUpItem} className="text-secondary fs-5 mb-4">
+                            <motion.p variants={fadeUpItem} className="text-secondary fs-6 fs-md-5 mb-4" style={{ lineHeight: '1.6' }}>
                                 Unifica el <strong>control académico y UTP (libClass)</strong> con las <strong>matrículas y recaudación online (Kódeca)</strong>. Sin doble digitación y con Inteligencia Artificial aplicada al aula real.
                             </motion.p>
 
